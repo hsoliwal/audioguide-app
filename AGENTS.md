@@ -44,3 +44,8 @@ Use existing M3/MOP/OpenRewrite recipes, FLLDCIM/BLLSE, CPULLM CPU/local tools, 
 
 Only current, executed, source-bound diff/lint/compile/test/contract/integration/runtime/fixed-point evidence can PASS. FAIL, HOLD, NOT_RUN and NOT_COVERED remain distinct. Diagnostic instrumentation is candidate/test-only and must not ship in product postimages without separate approval and verification. Emit a checkpoint and next bounded TODO after each pass. This rule is additive: stricter local contracts, license/provenance, security, branch protection and workspace lease rules remain controlling. Policy installation is not implementation or execution proof.
 <!-- SYNEXIA-LDD-1:end -->
+
+<!-- M3-DCD-LDD-1:2026-12-26 -->
+## M3-DCD-LDD-1 (all modules and work)
+Donor consolidation first: discover and compare pinned local/FOSS contracts, source/license/test oracle; reuse > compose > bridge > adapt > fork > implement typed residue. Use M3/MOP + FAQDD + SYNEXIA-LDD, CPU-first parsers/AST/dedup/summarizers and bounded untrusted CpuLLM only for unresolved typed gaps. Drill project > module > package > class > method > caller/callee/imports; typed WHAT/HOW/WHY/IN/OUT/EFFECTS/COST/EXAMPLES stubs, safe structured correlation/span/contract-hash/redacted-input/branch/outcome/elapsed debug logs, first divergence in good/bad traces. Independent bottom-up diff/lint/compile/tests/runtime/licenses/privacy gates; NOT_RUN != PASS, logs != proof. Preserve stricter local rules and upstream contracts. Maven-first and OpenAPI-first for established HTTP; refine processors, deposit permitted source/tests/redacted evidence to GitHub+Drive, no archives. Policy presence is not execution evidence.
+<!-- /M3-DCD-LDD-1:2026-12-26 -->
